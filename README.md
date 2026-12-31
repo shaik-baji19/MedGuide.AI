@@ -23,5 +23,6 @@
 - **Deployment:** Render
 
 ---
-
+## ⚠️ Disclaimer
+MedGuide AI is built for educational and demonstration purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare provider with any medical concerns.
  
