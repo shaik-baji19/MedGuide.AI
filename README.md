@@ -19,7 +19,7 @@
 
 - **Database:** MongoDB (Atlas)
 - **AI / Core Logic:** Generative AI
-- **Frontend & Backend:** *(Add your specific frameworks here, e.g., HTML/CSS/JS or React, Node.js/Express or Flask)*
+- **Frontend & Backend:** *(HTML/CSS/JS or React, Node.js/Express or Flask)*
 - **Deployment:** Render
 
 ---
